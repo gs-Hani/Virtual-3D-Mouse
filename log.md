@@ -16,3 +16,11 @@ All notable changes to **Deck Gyro Orbit** are documented in this file.
 - Gate mode, gate axis, and gate threshold settings (gyro gating is handled directly in Steam Input).
 - D-pad vertical zoom axis (`zoom_hat_y_axis`) and digital button zoom fallbacks (`zoom_in_key`, `zoom_out_key`).
 - Raw `EV_ABS` / `EV_KEY` technical labels in the sidebar UI.
+
+
+## [1.0.0.1] - 2026-12-13
+
+
+### Added
+- LICENSE file.
+- LICENSE header in the .py file.
